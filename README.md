@@ -4,6 +4,8 @@ Source for the personal landing page at [https://respirdoc.github.io/](https://r
 
 Matthew Tucker, DO, is a pulmonary and critical care physician who builds free teaching tools for clinicians and trainees.
 
+This site was built by Matthew Tucker, DO, with Grok.
+
 ## Projects
 
 - **[PulmCritCare](https://www.pulmcritcare.com)** — ICU teaching site with topic reviews, echo and ECG resources, and board-style self-assessment. Source: [respirdoc/pulmcritcare-public](https://github.com/respirdoc/pulmcritcare-public).
